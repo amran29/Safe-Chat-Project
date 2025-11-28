@@ -1,0 +1,17 @@
+# Node.js (Backend)
+**/node_modules/
+**/dist/
+**/.env
+npm-debug.log
+
+# Flutter (Mobile)
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.idea/
+**/*.iml
+
+# System files
+.DS_Store
+Thumbs.db
